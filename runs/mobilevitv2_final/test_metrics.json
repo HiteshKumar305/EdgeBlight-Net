@@ -1,0 +1,29 @@
+{
+ "no_gate": {
+  "per_class": {
+   "early_blight": {
+    "AP": 0.9816570582118332,
+    "precision": 0.9612068965517241,
+    "recall": 0.828996282527881,
+    "f1": 0.8902195608782435,
+    "support": 269
+   },
+   "late_blight": {
+    "AP": 0.987196620932712,
+    "precision": 0.9851485148514851,
+    "recall": 0.7453183520599251,
+    "f1": 0.8486140724946696,
+    "support": 267
+   }
+  },
+  "mAP": 0.9844268395722726,
+  "hamming_loss": 0.13725490196078433,
+  "exact_match": 0.7559912854030502,
+  "n_coinfected": 100,
+  "coinfected_both_detected": 0.0,
+  "severity_mae_real": NaN,
+  "severity_mae_single": 0.05655056983232498,
+  "n_severity_real": 0,
+  "exit_rate": 0.0
+ }
+}

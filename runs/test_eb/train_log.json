@@ -1,0 +1,26 @@
+{
+ "args": {
+  "manifest": "data/manifest.csv",
+  "kind": "edgeblight",
+  "backbone": "",
+  "out": "runs/test_eb",
+  "epochs": 1,
+  "bs": 8,
+  "lr": 0.001,
+  "size": 224,
+  "workers": 2,
+  "no_pretrained": false,
+  "no_ring": false,
+  "no_ca": false,
+  "seed": 0
+ },
+ "params_M": 1.28083,
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 1.0648143741656357,
+   "val_mAP": 0.9511013110385029,
+   "val_hamming": 0.16013071895424835
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "no_gate": {
+  "per_class": {
+   "early_blight": {
+    "AP": 0.9839954261385666,
+    "precision": 0.946360153256705,
+    "recall": 0.9182156133828996,
+    "f1": 0.9320754716981131,
+    "support": 269
+   },
+   "late_blight": {
+    "AP": 0.9864282382353701,
+    "precision": 0.9538461538461539,
+    "recall": 0.9288389513108615,
+    "f1": 0.9411764705882353,
+    "support": 267
+   }
+  },
+  "mAP": 0.9852118321869683,
+  "hamming_loss": 0.07298474945533769,
+  "exact_match": 0.8671023965141612,
+  "n_coinfected": 100,
+  "coinfected_both_detected": 0.65,
+  "severity_mae_real": NaN,
+  "severity_mae_single": 0.031302809715270996,
+  "n_severity_real": 0,
+  "exit_rate": 0.0
+ },
+ "tau": 0.29762419605908724,
+ "gated_val": {
+  "per_class": {
+   "early_blight": {
+    "AP": 0.9854943185679319,
+    "precision": 0.9507575757575758,
+    "recall": 0.9330855018587361,
+    "f1": 0.9418386491557224,
+    "support": 269
+   },
+   "late_blight": {
+    "AP": 0.9685063134796172,
+    "precision": 0.9601593625498008,
+    "recall": 0.8992537313432836,
+    "f1": 0.928709055876686,
+    "support": 268
+   }
+  },
+  "mAP": 0.9770003160237746,
+  "hamming_loss": 0.07407407407407407,
+  "exact_match": 0.8649237472766884,
+  "n_coinfected": 100,
+  "coinfected_both_detected": 0.61,
+  "severity_mae_real": NaN,
+  "severity_mae_single": 0.03500296175479889,
+  "n_severity_real": 0,
+  "exit_rate": 0.6993464052287581
+ },
+ "gated_test": {
+  "per_class": {
+   "early_blight": {
+    "AP": 0.9818011236060811,
+    "precision": 0.9461538461538461,
+    "recall": 0.9144981412639405,
+    "f1": 0.9300567107750473,
+    "support": 269
+   },
+   "late_blight": {
+    "AP": 0.9778082856668486,
+    "precision": 0.9536679536679536,
+    "recall": 0.9250936329588015,
+    "f1": 0.9391634980988595,
+    "support": 267
+   }
+  },
+  "mAP": 0.9798047046364649,
+  "hamming_loss": 0.07516339869281045,
+  "exact_match": 0.8649237472766884,
+  "n_coinfected": 100,
+  "coinfected_both_detected": 0.64,
+  "severity_mae_real": NaN,
+  "severity_mae_single": 0.05194336920976639,
+  "n_severity_real": 0,
+  "exit_rate": 0.7167755991285403
+ }
+}
